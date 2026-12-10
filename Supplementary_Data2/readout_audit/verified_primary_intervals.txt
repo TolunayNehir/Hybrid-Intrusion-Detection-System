@@ -1,0 +1,1 @@
+All 150 primary paired 95% intervals reproduced from event-level scores and fingerprint groups with 2000 bootstrap draws each. Maximum absolute endpoint discrepancy 0.0

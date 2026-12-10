@@ -1,0 +1,95 @@
+{
+  "n_test": 228,
+  "n_test_fingerprint_groups": 227,
+  "bootstrap_unit": "test fingerprint group",
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261210,
+  "mean_over_fit_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "input_hashes": {
+    "results/predictions/classical8d_val.npz": "a00f075b35247d1a91f1b786b61da0ae41e9046c8c03a60e9b23ec9dd333d64d",
+    "results/predictions/classical8d_test.npz": "a7f321f5115719d82d73dc7d01c027ef7a30a06a2cacfed7856c1394752337b6",
+    "results/predictions/quantumai_seed0_val.npz": "1e0e205442105d45a4151b8c66da83bf87f0141c035050d9a9ba039bab7851fe",
+    "results/predictions/quantumai_seed0_test.npz": "7c92ee1f20b971deadc2e737388cc47dfd1d87d30157b66cfc853a7e507bddf8",
+    "results/predictions/quantumai_seed1_val.npz": "c743183d55671f5abcd35e12163de9f8866b99ce9025677ebd8a8839af0226fa",
+    "results/predictions/quantumai_seed1_test.npz": "0c7e3eafb8c962a7810e9fe40c0839cb552a1a5d4bc69233bc2eadd98458fa0a",
+    "results/predictions/quantumai_seed2_val.npz": "eb8053864f6ef1e38426b58b0a301a4c3af5ecb8951c0906e02bdaee690de575",
+    "results/predictions/quantumai_seed2_test.npz": "a592175d79c546ca221221a078acbc68250012278b0fc849d72817a364bdce8e",
+    "results/predictions/quantumai_seed3_val.npz": "b414e8afaacd950cd6c13f4bfa88895f3260d7b0b3c6393b68e8dbfc6ca718ca",
+    "results/predictions/quantumai_seed3_test.npz": "3e1dbf36b4602b301d757e15b9ddf1b121445c9e7dce9a04cd3d54de4c2f9cc4",
+    "results/predictions/quantumai_seed4_val.npz": "8f2165c6448b9744607cad723e46d84f2a80f8d6f3758dbb11e00788c2d1883e",
+    "results/predictions/quantumai_seed4_test.npz": "b329af113648f35893fa4331a516450b8f476ddf3d63e7bf955a6329dac38202",
+    "results/predictions/vqc_seed0_val.npz": "733c18d275bda027a2246ff12b0f6773a7b5028cabc1ae8ce57d1fa562326ddb",
+    "results/predictions/vqc_seed0_test.npz": "20fed3c35ddd96d1e8b14577ee3c3e28b0e5c0938d88cea783d70bbceac53dcf",
+    "results/predictions/vqc_seed1_val.npz": "c0c3edffa9262febbc70d233fa2b9abbd2754a27077d37081f8397469a151932",
+    "results/predictions/vqc_seed1_test.npz": "e7377688bfa6c6d58e316e6595a89bab97cef0d32622ef4da0f24c9634ac3468",
+    "results/predictions/vqc_seed2_val.npz": "6eb9e68b7325c5275837235ef2e9ed1052d51fbabdb2fda6e77c64abd659b2d0",
+    "results/predictions/vqc_seed2_test.npz": "7d422adccc6ddbfd8efdd1ccc762075ae0e0240f3be3ee3e2447813698feb3f8",
+    "results/predictions/vqc_seed3_val.npz": "dcc04ea351c7f123bbdcea3674ca3acddee5cbe4ee506e389dafa7b7c0bdcce6",
+    "results/predictions/vqc_seed3_test.npz": "93fa863065270160b40af2591178c1e3f493946cdd508abe4cb6e9391cb64e1c",
+    "results/predictions/vqc_seed4_val.npz": "bad64abc1c35ae1d89d6d7b4234ad81a9fb00178cd6860f8df72f4f0beb3e56a",
+    "results/predictions/vqc_seed4_test.npz": "144d7c4ded753d2bc01ff0faa53bb5aa43e125a4d9d413ae22db98dd84068492",
+    "qcnn_seed0.npz": "c460c7c988156aae15c10e58c27d7f5de3a00f82509ab5924546feee9dbab0a2",
+    "qcnn_seed1.npz": "37ef445f2ffe24125994e417022e9332c62bed12869c9ef1ba9b90da444783f8",
+    "qcnn_seed2.npz": "364e113b6c2c87e3879bb22e40d28c6eff7878e8e6ded7a15ad0d70121d210ce",
+    "qcnn_seed3.npz": "ef1b794c9e19dc80be859221e292dbde3af772aa3319115f50a6170cf2a33f9e",
+    "qcnn_seed4.npz": "dae318fbb1791a7f64e6a357bc702d33e8a8ddcd5e3c765ecea59205916f227e"
+  },
+  "original_qcnn_per_seed": [
+    0.8376412171134934,
+    0.8680555555555556,
+    0.8640324721543582,
+    0.8726085197387434,
+    0.8635916240470906
+  ],
+  "local_qcnn_per_seed": [
+    0.8376412171134933,
+    0.8680555555555556,
+    0.868421052631579,
+    0.8769562871019967,
+    0.8591179423804742
+  ],
+  "comparisons": [
+    {
+      "left": "feature head",
+      "right": "Classical-8D",
+      "left_macro_f1": 0.8397598982475494,
+      "right_macro_f1": 0.8848932038834951,
+      "mean_difference": -0.04513330563594575,
+      "bootstrap_low": -0.08282707324458645,
+      "bootstrap_high": -0.00904818508344904
+    },
+    {
+      "left": "VQC L4",
+      "right": "Classical-8D",
+      "left_macro_f1": 0.6822513181049021,
+      "right_macro_f1": 0.8848932038834951,
+      "mean_difference": -0.202641885778593,
+      "bootstrap_low": -0.2516662346801182,
+      "bootstrap_high": -0.1567859253013127
+    },
+    {
+      "left": "QCNN pooled marginals",
+      "right": "Classical-8D",
+      "left_macro_f1": 0.8620384109566197,
+      "right_macro_f1": 0.8848932038834951,
+      "mean_difference": -0.022854792926875422,
+      "bootstrap_low": -0.0673719122007826,
+      "bootstrap_high": 0.021121483215851524
+    },
+    {
+      "left": "QCNN pooled marginals",
+      "right": "quantile-8D logistic",
+      "left_macro_f1": 0.8620384109566197,
+      "right_macro_f1": 0.8639696683923862,
+      "mean_difference": -0.001931257435766498,
+      "bootstrap_low": -0.022795291044059616,
+      "bootstrap_high": 0.018680215538282384
+    }
+  ]
+}

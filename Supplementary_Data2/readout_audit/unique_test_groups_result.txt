@@ -1,0 +1,3 @@
+cicids retained test rows 10154 10952 original mean deltas [0.09717 0.08964 0.09333 0.09393 0.08269] restricted [0.09995 0.0911  0.09607 0.09695 0.08593] positive splits [10 10 10 10 10] [10 10 10 10 10] sign changes 0
+nslkdd retained test rows 4727 4869 original mean deltas [0.01461 0.01587 0.01694 0.01623 0.01658] restricted [0.01388 0.01528 0.01583 0.01529 0.01584] positive splits [10 10 10 10 10] [ 9 10 10 10 10] sign changes 1
+unsw retained test rows 5960 6380 original mean deltas [0.00161 0.00746 0.00929 0.00871 0.00991] restricted [0.00173 0.00702 0.00997 0.00927 0.00994] positive splits [ 6 10 10 10 10] [ 5 10 10 10 10] sign changes 1

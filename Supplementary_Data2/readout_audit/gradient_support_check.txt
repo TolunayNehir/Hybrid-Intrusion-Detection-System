@@ -1,0 +1,6 @@
+reup1 potentially influential 1 of 16 / small observed 1 extra possible 0 / full observed 1 extra possible 0
+reup2 potentially influential 5 of 32 / small observed 5 extra possible 0 / full observed 5 extra possible 0
+reup4 potentially influential 25 of 64 / small observed 25 extra possible 0 / full observed 25 extra possible 0
+reup6 potentially influential 57 of 96 / small observed 57 extra possible 0 / full observed 57 extra possible 0
+reup8 potentially influential 89 of 128 / small observed 89 extra possible 0 / full observed 89 extra possible 0
+qcnn potentially influential 33 of 42 / small observed 33 extra possible 0 / full observed 33 extra possible 0

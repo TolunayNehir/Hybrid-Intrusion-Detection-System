@@ -1,0 +1,45 @@
+{
+  "train_n": 1311,
+  "validation_n": 232,
+  "steps": 200,
+  "batch": 32,
+  "circuit": "qcnn",
+  "outcome": "validation log loss after common eight-output refit",
+  "by_seed": [
+    {
+      "seed": 0,
+      "initial_circuit": 0.23963194446781813,
+      "single": 0.2383502245056854,
+      "eight": 0.20228994668134875,
+      "eight_minus_single": -0.036060277824336656
+    },
+    {
+      "seed": 1,
+      "initial_circuit": 0.2412314160821464,
+      "single": 0.22804212521624773,
+      "eight": 0.1942178837534006,
+      "eight_minus_single": -0.03382424146284713
+    },
+    {
+      "seed": 2,
+      "initial_circuit": 0.241866236635269,
+      "single": 0.20826095112959545,
+      "eight": 0.2076976843558705,
+      "eight_minus_single": -0.0005632667737249519
+    },
+    {
+      "seed": 3,
+      "initial_circuit": 0.24556300939943815,
+      "single": 0.23065355511403507,
+      "eight": 0.193763101911483,
+      "eight_minus_single": -0.036890453202552076
+    },
+    {
+      "seed": 4,
+      "initial_circuit": 0.23286453738219498,
+      "single": 0.2146391838274084,
+      "eight": 0.2061865168644565,
+      "eight_minus_single": -0.00845266696295191
+    }
+  ]
+}

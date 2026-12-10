@@ -1,0 +1,262 @@
+{
+ "gd300_scaled": {
+  "description": "coordinates/pi, 300 gradient steps, no penalty",
+  "n_fits": 5,
+  "test_macro_f1_mean": 0.8397598982475494,
+  "test_macro_f1_sd": 0.007573868392141459,
+  "test_macro_f1_per_fit": [
+   0.8375661885048619,
+   0.8332178332178333,
+   0.8375661885048619,
+   0.8375661885048619,
+   0.8528830925053281
+  ],
+  "val_macro_f1_mean": 0.8589177165796473,
+  "thresholds": [
+   0.6,
+   0.6,
+   0.6,
+   0.6,
+   0.5800000000000001
+  ],
+  "minus_classical8d": {
+   "difference": -0.04513330563594575,
+   "ci95": [
+    -0.08191566085417858,
+    -0.00871441660076687
+   ],
+   "n_groups": 227,
+   "n_boot": 10000
+  },
+  "max_abs_diff_to_stored_test_probabilities": [
+   1.147158501524359e-08,
+   1.1561446355834448e-08,
+   1.1803509836205706e-08,
+   1.1253416531964433e-08,
+   1.1607878658281834e-08
+  ]
+ },
+ "gd3000_scaled": {
+  "description": "coordinates/pi, 3000 gradient steps, no penalty",
+  "n_fits": 5,
+  "test_macro_f1_mean": 0.8375661885048619,
+  "test_macro_f1_sd": 0.0,
+  "test_macro_f1_per_fit": [
+   0.8375661885048619,
+   0.8375661885048619,
+   0.8375661885048619,
+   0.8375661885048619,
+   0.8375661885048619
+  ],
+  "val_macro_f1_mean": 0.8636199867260832,
+  "thresholds": [
+   0.63,
+   0.63,
+   0.63,
+   0.63,
+   0.63
+  ],
+  "minus_classical8d": {
+   "difference": -0.047327015378633264,
+   "ci95": [
+    -0.09303300649221519,
+    -0.002372812588504228
+   ],
+   "n_groups": 227,
+   "n_boot": 10000
+  }
+ },
+ "gd30000_scaled": {
+  "description": "coordinates/pi, 30000 gradient steps, no penalty",
+  "n_fits": 5,
+  "test_macro_f1_mean": 0.8666874561471897,
+  "test_macro_f1_sd": 1.2412670766236366e-16,
+  "test_macro_f1_per_fit": [
+   0.8666874561471896,
+   0.8666874561471896,
+   0.8666874561471896,
+   0.8666874561471896,
+   0.8666874561471896
+  ],
+  "val_macro_f1_mean": 0.8906262277048793,
+  "thresholds": [
+   0.38,
+   0.38,
+   0.38,
+   0.38,
+   0.38
+  ],
+  "minus_classical8d": {
+   "difference": -0.018205747736305455,
+   "ci95": [
+    -0.03729155706326183,
+    -0.004416738146572438
+   ],
+   "n_groups": 227,
+   "n_boot": 10000
+  }
+ },
+ "gd300000_scaled": {
+  "description": "coordinates/pi, 300000 gradient steps, no penalty",
+  "n_fits": 5,
+  "test_macro_f1_mean": 0.8852497096399535,
+  "test_macro_f1_sd": 0.0,
+  "test_macro_f1_per_fit": [
+   0.8852497096399535,
+   0.8852497096399535,
+   0.8852497096399535,
+   0.8852497096399535,
+   0.8852497096399535
+  ],
+  "val_macro_f1_mean": 0.9001564945226918,
+  "thresholds": [
+   0.44,
+   0.44,
+   0.44,
+   0.44,
+   0.44
+  ],
+  "minus_classical8d": {
+   "difference": 0.0003565057564584029,
+   "ci95": [
+    -0.017300642865201686,
+    0.018215110426717113
+   ],
+   "n_groups": 227,
+   "n_boot": 10000
+  }
+ },
+ "gd300_unscaled": {
+  "description": "coordinates not divided by pi, 300 gradient steps, no penalty",
+  "n_fits": 5,
+  "test_macro_f1_mean": 0.8409759283850265,
+  "test_macro_f1_sd": 0.0019066942386919267,
+  "test_macro_f1_per_fit": [
+   0.8418009405597101,
+   0.8418009405597101,
+   0.8375661885048619,
+   0.8418009405597101,
+   0.8419106317411402
+  ],
+  "val_macro_f1_mean": 0.8601686696319941,
+  "thresholds": [
+   0.64,
+   0.64,
+   0.62,
+   0.64,
+   0.63
+  ],
+  "minus_classical8d": {
+   "difference": -0.04391727549846858,
+   "ci95": [
+    -0.09051559709345916,
+    0.0021230931645670977
+   ],
+   "n_groups": 227,
+   "n_boot": 10000
+  }
+ },
+ "converged_nopenalty": {
+  "description": "no penalty, solved to convergence (scale-free)",
+  "n_fits": 1,
+  "test_macro_f1_mean": 0.8809169165296451,
+  "test_macro_f1_sd": 0.0,
+  "test_macro_f1_per_fit": [
+   0.8809169165296451
+  ],
+  "val_macro_f1_mean": 0.900553347361858,
+  "thresholds": [
+   0.42000000000000004
+  ],
+  "minus_classical8d": {
+   "difference": -0.003976287353850028,
+   "ci95": [
+    -0.021894423028724064,
+    0.014152993564846022
+   ],
+   "n_groups": 227,
+   "n_boot": 10000
+  }
+ },
+ "c1_scaled": {
+  "description": "coordinates/pi, L2 penalty C=1, converged",
+  "n_fits": 1,
+  "test_macro_f1_mean": 0.8482499412731971,
+  "test_macro_f1_sd": 0.0,
+  "test_macro_f1_per_fit": [
+   0.8482499412731971
+  ],
+  "val_macro_f1_mean": 0.8809974747474747,
+  "thresholds": [
+   0.43
+  ],
+  "minus_classical8d": {
+   "difference": -0.036643262610298044,
+   "ci95": [
+    -0.06329702566496422,
+    -0.01374855042655957
+   ],
+   "n_groups": 227,
+   "n_boot": 10000
+  }
+ },
+ "classical8d": {
+  "description": "Classical-8D of the paper: coordinates, L2 penalty C=1, converged",
+  "n_fits": 1,
+  "test_macro_f1_mean": 0.8848932038834951,
+  "test_macro_f1_sd": 0.0,
+  "test_macro_f1_per_fit": [
+   0.8848932038834951
+  ],
+  "val_macro_f1_mean": 0.9001564945226916,
+  "thresholds": [
+   0.42000000000000004
+  ],
+  "minus_classical8d": null,
+  "max_abs_diff_to_stored_test_probabilities": 0.0
+ },
+ "fisher1d": {
+  "description": "first coordinate only, logistic regression",
+  "n_fits": 1,
+  "test_macro_f1_mean": 0.84859375,
+  "test_macro_f1_sd": 0.0,
+  "test_macro_f1_per_fit": [
+   0.84859375
+  ],
+  "val_macro_f1_mean": 0.8681172204253651,
+  "thresholds": [
+   0.33
+  ],
+  "minus_classical8d": {
+   "difference": -0.03629945388349509,
+   "ci95": [
+    -0.0656506338583132,
+    -0.009233004300747293
+   ],
+   "n_groups": 227,
+   "n_boot": 10000
+  }
+ },
+ "lr_quantile": {
+  "description": "quantile angles, logistic regression C=1",
+  "n_fits": 1,
+  "test_macro_f1_mean": 0.8639696683923863,
+  "test_macro_f1_sd": 0.0,
+  "test_macro_f1_per_fit": [
+   0.8639696683923863
+  ],
+  "val_macro_f1_mean": 0.9078372396572272,
+  "thresholds": [
+   0.63
+  ],
+  "minus_classical8d": {
+   "difference": -0.020923535491108813,
+   "ci95": [
+    -0.06719877699732675,
+    0.025614530591153997
+   ],
+   "n_groups": 227,
+   "n_boot": 10000
+  }
+ }
+}

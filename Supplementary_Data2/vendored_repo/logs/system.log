@@ -1,0 +1,500 @@
+2026-12-10 14:05:49,884 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:05:49,911 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:05:53,697 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1048 samples | 40 epochs | pos_weight=0.67
+2026-12-10 14:05:54,892 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1269  acc=0.9418
+2026-12-10 14:05:55,820 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0690  acc=0.9618
+2026-12-10 14:05:56,805 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0535  acc=0.9714
+2026-12-10 14:05:57,845 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0437  acc=0.9761
+2026-12-10 14:05:58,899 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0568  acc=0.9676
+2026-12-10 14:05:59,950 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0322  acc=0.9761
+2026-12-10 14:06:00,943 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0303  acc=0.9771
+2026-12-10 14:06:01,910 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0251  acc=0.9819
+2026-12-10 14:06:01,910 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:06:01,918 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:06:01,922 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:06:01,922 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1048 samples | 40 epochs | pos_weight=0.67
+2026-12-10 14:06:03,246 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0656  acc=0.9666  lr=0.001000
+2026-12-10 14:06:04,479 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0453  acc=0.9771  lr=0.001000
+2026-12-10 14:06:05,679 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0400  acc=0.9742  lr=0.001000
+2026-12-10 14:06:06,853 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0331  acc=0.9809  lr=0.001000
+2026-12-10 14:06:06,854 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:06:06,890 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:06:06,891 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:06:06,892 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1049 samples | 40 epochs | pos_weight=0.66
+2026-12-10 14:06:07,991 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1173  acc=0.9476
+2026-12-10 14:06:08,947 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0982  acc=0.9571
+2026-12-10 14:06:09,961 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0477  acc=0.9771
+2026-12-10 14:06:10,917 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0413  acc=0.9743
+2026-12-10 14:06:11,841 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0296  acc=0.9847
+2026-12-10 14:06:12,903 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0264  acc=0.9847
+2026-12-10 14:06:14,053 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0230  acc=0.9857
+2026-12-10 14:06:15,079 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0243  acc=0.9847
+2026-12-10 14:06:15,079 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:06:15,083 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:06:15,084 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:06:15,085 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1049 samples | 40 epochs | pos_weight=0.66
+2026-12-10 14:06:16,184 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0612  acc=0.9695  lr=0.001000
+2026-12-10 14:06:17,310 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0407  acc=0.9800  lr=0.001000
+2026-12-10 14:06:18,468 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0439  acc=0.9809  lr=0.001000
+2026-12-10 14:06:19,697 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0344  acc=0.9809  lr=0.001000
+2026-12-10 14:06:19,698 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:06:19,739 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:06:19,740 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:06:19,744 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1049 samples | 40 epochs | pos_weight=0.71
+2026-12-10 14:06:20,779 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1205  acc=0.9390
+2026-12-10 14:06:21,843 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.1065  acc=0.9495
+2026-12-10 14:06:22,844 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0474  acc=0.9743
+2026-12-10 14:06:23,898 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0394  acc=0.9752
+2026-12-10 14:06:24,812 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0407  acc=0.9762
+2026-12-10 14:06:25,831 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0305  acc=0.9800
+2026-12-10 14:06:26,786 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0353  acc=0.9781
+2026-12-10 14:06:27,723 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0238  acc=0.9828
+2026-12-10 14:06:27,723 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:06:27,726 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:06:27,727 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:06:27,728 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1049 samples | 40 epochs | pos_weight=0.71
+2026-12-10 14:06:28,948 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0679  acc=0.9685  lr=0.001000
+2026-12-10 14:06:30,126 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0434  acc=0.9771  lr=0.001000
+2026-12-10 14:06:31,190 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0331  acc=0.9800  lr=0.001000
+2026-12-10 14:06:32,373 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0272  acc=0.9847  lr=0.001000
+2026-12-10 14:06:32,373 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:06:32,411 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:06:32,413 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:06:32,413 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1049 samples | 40 epochs | pos_weight=0.69
+2026-12-10 14:06:33,437 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1320  acc=0.9418
+2026-12-10 14:06:34,312 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0668  acc=0.9619
+2026-12-10 14:06:35,350 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0523  acc=0.9724
+2026-12-10 14:06:36,355 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0420  acc=0.9752
+2026-12-10 14:06:37,286 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0432  acc=0.9714
+2026-12-10 14:06:38,397 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0286  acc=0.9781
+2026-12-10 14:06:39,519 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0319  acc=0.9781
+2026-12-10 14:06:40,458 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0285  acc=0.9781
+2026-12-10 14:06:40,458 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:06:40,462 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:06:40,464 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:06:40,464 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1049 samples | 40 epochs | pos_weight=0.69
+2026-12-10 14:06:41,674 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0718  acc=0.9600  lr=0.001000
+2026-12-10 14:06:42,810 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0435  acc=0.9752  lr=0.001000
+2026-12-10 14:06:44,051 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0351  acc=0.9800  lr=0.001000
+2026-12-10 14:06:45,345 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0341  acc=0.9771  lr=0.001000
+2026-12-10 14:06:45,345 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:06:45,384 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:06:45,385 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:06:45,385 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1049 samples | 40 epochs | pos_weight=0.69
+2026-12-10 14:06:46,426 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1249  acc=0.9428
+2026-12-10 14:06:47,471 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0944  acc=0.9533
+2026-12-10 14:06:48,711 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0486  acc=0.9714
+2026-12-10 14:06:49,715 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0480  acc=0.9724
+2026-12-10 14:06:50,719 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0457  acc=0.9733
+2026-12-10 14:06:51,640 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0342  acc=0.9743
+2026-12-10 14:06:52,621 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0358  acc=0.9781
+2026-12-10 14:06:53,610 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0280  acc=0.9809
+2026-12-10 14:06:53,610 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:06:53,614 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:06:53,615 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:06:53,615 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1049 samples | 40 epochs | pos_weight=0.69
+2026-12-10 14:06:54,847 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0704  acc=0.9628  lr=0.001000
+2026-12-10 14:06:56,075 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0475  acc=0.9724  lr=0.001000
+2026-12-10 14:06:57,225 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0427  acc=0.9790  lr=0.001000
+2026-12-10 14:06:58,416 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0325  acc=0.9800  lr=0.001000
+2026-12-10 14:06:58,417 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:06:58,468 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:06:58,470 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:06:58,471 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1048 samples | 40 epochs | pos_weight=0.67
+2026-12-10 14:06:59,636 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1131  acc=0.9427
+2026-12-10 14:07:00,722 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0878  acc=0.9590
+2026-12-10 14:07:01,744 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0533  acc=0.9742
+2026-12-10 14:07:02,687 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0429  acc=0.9723
+2026-12-10 14:07:03,643 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0347  acc=0.9781
+2026-12-10 14:07:04,556 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0291  acc=0.9809
+2026-12-10 14:07:05,582 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0237  acc=0.9819
+2026-12-10 14:07:06,553 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0196  acc=0.9828
+2026-12-10 14:07:06,554 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:07:06,557 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:07:06,558 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:07:06,559 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1048 samples | 40 epochs | pos_weight=0.67
+2026-12-10 14:07:07,710 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0786  acc=0.9618  lr=0.001000
+2026-12-10 14:07:08,923 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0582  acc=0.9685  lr=0.001000
+2026-12-10 14:07:10,247 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0410  acc=0.9723  lr=0.001000
+2026-12-10 14:07:11,405 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0357  acc=0.9761  lr=0.001000
+2026-12-10 14:07:11,406 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:07:11,440 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:07:11,441 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:07:11,443 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1049 samples | 40 epochs | pos_weight=0.66
+2026-12-10 14:07:12,357 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1109  acc=0.9409
+2026-12-10 14:07:13,411 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0788  acc=0.9542
+2026-12-10 14:07:14,413 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0426  acc=0.9752
+2026-12-10 14:07:15,341 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0361  acc=0.9781
+2026-12-10 14:07:16,403 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0265  acc=0.9838
+2026-12-10 14:07:17,500 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0227  acc=0.9857
+2026-12-10 14:07:18,803 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0240  acc=0.9838
+2026-12-10 14:07:21,483 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0237  acc=0.9847
+2026-12-10 14:07:21,483 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:07:21,487 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:07:21,490 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:07:21,491 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1049 samples | 40 epochs | pos_weight=0.66
+2026-12-10 14:07:25,579 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0763  acc=0.9638  lr=0.001000
+2026-12-10 14:07:28,050 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0554  acc=0.9714  lr=0.001000
+2026-12-10 14:07:29,917 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0353  acc=0.9847  lr=0.001000
+2026-12-10 14:07:31,287 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0360  acc=0.9809  lr=0.001000
+2026-12-10 14:07:31,288 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:07:31,326 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:07:31,327 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:07:31,328 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1049 samples | 40 epochs | pos_weight=0.71
+2026-12-10 14:07:32,611 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1344  acc=0.9409
+2026-12-10 14:07:33,677 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0928  acc=0.9542
+2026-12-10 14:07:34,739 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0455  acc=0.9704
+2026-12-10 14:07:35,722 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0395  acc=0.9733
+2026-12-10 14:07:37,016 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0363  acc=0.9771
+2026-12-10 14:07:38,139 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0256  acc=0.9847
+2026-12-10 14:07:39,322 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0325  acc=0.9790
+2026-12-10 14:07:40,220 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0216  acc=0.9847
+2026-12-10 14:07:40,220 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:07:40,224 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:07:40,225 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:07:40,226 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1049 samples | 40 epochs | pos_weight=0.71
+2026-12-10 14:07:41,151 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0848  acc=0.9533  lr=0.001000
+2026-12-10 14:07:42,010 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0481  acc=0.9733  lr=0.001000
+2026-12-10 14:07:42,875 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0361  acc=0.9771  lr=0.001000
+2026-12-10 14:07:43,740 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0304  acc=0.9828  lr=0.001000
+2026-12-10 14:07:43,741 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:07:43,770 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:07:43,771 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:07:43,771 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1049 samples | 40 epochs | pos_weight=0.69
+2026-12-10 14:07:44,597 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1262  acc=0.9399
+2026-12-10 14:07:45,426 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0919  acc=0.9552
+2026-12-10 14:07:46,193 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0487  acc=0.9695
+2026-12-10 14:07:46,949 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0387  acc=0.9771
+2026-12-10 14:07:47,716 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0338  acc=0.9790
+2026-12-10 14:07:48,479 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0220  acc=0.9809
+2026-12-10 14:07:49,383 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0240  acc=0.9838
+2026-12-10 14:07:50,174 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0205  acc=0.9819
+2026-12-10 14:07:50,174 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:07:50,177 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:07:50,178 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:07:50,178 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1049 samples | 40 epochs | pos_weight=0.69
+2026-12-10 14:07:51,079 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0816  acc=0.9571  lr=0.001000
+2026-12-10 14:07:52,112 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0527  acc=0.9762  lr=0.001000
+2026-12-10 14:07:53,095 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0421  acc=0.9781  lr=0.001000
+2026-12-10 14:07:53,960 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0387  acc=0.9704  lr=0.001000
+2026-12-10 14:07:53,961 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:07:53,991 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:07:53,993 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:07:53,993 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1049 samples | 40 epochs | pos_weight=0.69
+2026-12-10 14:07:54,840 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1359  acc=0.9390
+2026-12-10 14:07:55,582 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0922  acc=0.9542
+2026-12-10 14:07:56,355 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0509  acc=0.9647
+2026-12-10 14:07:57,290 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0390  acc=0.9743
+2026-12-10 14:07:58,320 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0330  acc=0.9790
+2026-12-10 14:07:59,444 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0272  acc=0.9800
+2026-12-10 14:08:00,315 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0268  acc=0.9781
+2026-12-10 14:08:01,413 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0263  acc=0.9809
+2026-12-10 14:08:01,414 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:08:01,420 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:08:01,422 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:08:01,423 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1049 samples | 40 epochs | pos_weight=0.69
+2026-12-10 14:08:02,513 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0715  acc=0.9600  lr=0.001000
+2026-12-10 14:08:03,533 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0583  acc=0.9657  lr=0.001000
+2026-12-10 14:08:04,525 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0426  acc=0.9771  lr=0.001000
+2026-12-10 14:08:05,512 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0395  acc=0.9752  lr=0.001000
+2026-12-10 14:08:05,512 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:08:05,564 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:08:05,565 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:08:05,566 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1048 samples | 40 epochs | pos_weight=0.67
+2026-12-10 14:08:06,516 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1127  acc=0.9437
+2026-12-10 14:08:07,576 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0827  acc=0.9618
+2026-12-10 14:08:09,159 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0508  acc=0.9723
+2026-12-10 14:08:09,924 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0441  acc=0.9761
+2026-12-10 14:08:10,663 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0389  acc=0.9781
+2026-12-10 14:08:11,452 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0293  acc=0.9771
+2026-12-10 14:08:12,275 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0229  acc=0.9819
+2026-12-10 14:08:13,089 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0217  acc=0.9819
+2026-12-10 14:08:13,089 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:08:13,092 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:08:13,093 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:08:13,093 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1048 samples | 40 epochs | pos_weight=0.67
+2026-12-10 14:08:14,068 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0720  acc=0.9647  lr=0.001000
+2026-12-10 14:08:15,436 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0501  acc=0.9752  lr=0.001000
+2026-12-10 14:08:16,430 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0402  acc=0.9771  lr=0.001000
+2026-12-10 14:08:17,301 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0329  acc=0.9800  lr=0.001000
+2026-12-10 14:08:17,302 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:08:17,331 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:08:17,332 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:08:17,332 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1049 samples | 40 epochs | pos_weight=0.66
+2026-12-10 14:08:18,085 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1101  acc=0.9504
+2026-12-10 14:08:18,933 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0747  acc=0.9619
+2026-12-10 14:08:19,783 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0617  acc=0.9695
+2026-12-10 14:08:20,538 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0548  acc=0.9752
+2026-12-10 14:08:21,284 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0450  acc=0.9819
+2026-12-10 14:08:22,029 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0351  acc=0.9828
+2026-12-10 14:08:22,753 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0270  acc=0.9847
+2026-12-10 14:08:23,484 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0245  acc=0.9857
+2026-12-10 14:08:23,484 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:08:23,486 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:08:23,488 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:08:23,488 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1049 samples | 40 epochs | pos_weight=0.66
+2026-12-10 14:08:24,374 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0718  acc=0.9619  lr=0.001000
+2026-12-10 14:08:25,429 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0424  acc=0.9800  lr=0.001000
+2026-12-10 14:08:26,508 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0328  acc=0.9847  lr=0.001000
+2026-12-10 14:08:27,565 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0274  acc=0.9838  lr=0.001000
+2026-12-10 14:08:27,565 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:08:27,600 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:08:27,602 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:08:27,605 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1049 samples | 40 epochs | pos_weight=0.71
+2026-12-10 14:08:28,940 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1172  acc=0.9466
+2026-12-10 14:08:29,790 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0808  acc=0.9609
+2026-12-10 14:08:30,561 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0464  acc=0.9790
+2026-12-10 14:08:31,382 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0337  acc=0.9800
+2026-12-10 14:08:32,200 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0346  acc=0.9809
+2026-12-10 14:08:32,972 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0302  acc=0.9809
+2026-12-10 14:08:33,692 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0247  acc=0.9838
+2026-12-10 14:08:34,534 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0222  acc=0.9867
+2026-12-10 14:08:34,534 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:08:34,538 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:08:34,539 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:08:34,540 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1049 samples | 40 epochs | pos_weight=0.71
+2026-12-10 14:08:35,462 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0700  acc=0.9628  lr=0.001000
+2026-12-10 14:08:36,441 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0451  acc=0.9771  lr=0.001000
+2026-12-10 14:08:37,627 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0343  acc=0.9781  lr=0.001000
+2026-12-10 14:08:38,710 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0299  acc=0.9847  lr=0.001000
+2026-12-10 14:08:38,710 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:08:38,750 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:08:38,751 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:08:38,754 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1049 samples | 40 epochs | pos_weight=0.69
+2026-12-10 14:08:39,634 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1219  acc=0.9438
+2026-12-10 14:08:40,331 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0639  acc=0.9647
+2026-12-10 14:08:41,308 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0420  acc=0.9752
+2026-12-10 14:08:42,427 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0442  acc=0.9676
+2026-12-10 14:08:43,217 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0321  acc=0.9809
+2026-12-10 14:08:44,023 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0276  acc=0.9800
+2026-12-10 14:08:45,013 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0266  acc=0.9828
+2026-12-10 14:08:46,222 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0256  acc=0.9800
+2026-12-10 14:08:46,222 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:08:46,227 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:08:46,229 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:08:46,229 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1049 samples | 40 epochs | pos_weight=0.69
+2026-12-10 14:08:47,532 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0795  acc=0.9619  lr=0.001000
+2026-12-10 14:08:48,529 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0439  acc=0.9790  lr=0.001000
+2026-12-10 14:08:49,558 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0376  acc=0.9828  lr=0.001000
+2026-12-10 14:08:50,582 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0389  acc=0.9828  lr=0.001000
+2026-12-10 14:08:50,583 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:08:50,617 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:08:50,618 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:08:50,620 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1049 samples | 40 epochs | pos_weight=0.69
+2026-12-10 14:08:51,511 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1170  acc=0.9466
+2026-12-10 14:08:52,387 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0877  acc=0.9600
+2026-12-10 14:08:53,386 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0560  acc=0.9676
+2026-12-10 14:08:54,272 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0455  acc=0.9724
+2026-12-10 14:08:55,225 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0362  acc=0.9762
+2026-12-10 14:08:56,501 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0285  acc=0.9800
+2026-12-10 14:08:57,356 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0257  acc=0.9790
+2026-12-10 14:08:58,177 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0265  acc=0.9790
+2026-12-10 14:08:58,178 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:08:58,181 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:08:58,182 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:08:58,183 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1049 samples | 40 epochs | pos_weight=0.69
+2026-12-10 14:08:59,222 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0747  acc=0.9647  lr=0.001000
+2026-12-10 14:09:00,214 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0487  acc=0.9704  lr=0.001000
+2026-12-10 14:09:01,417 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0420  acc=0.9800  lr=0.001000
+2026-12-10 14:09:02,494 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0359  acc=0.9800  lr=0.001000
+2026-12-10 14:09:02,494 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:09:02,544 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:09:02,545 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:09:02,546 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1048 samples | 40 epochs | pos_weight=0.67
+2026-12-10 14:09:03,502 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1153  acc=0.9447
+2026-12-10 14:09:04,328 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0939  acc=0.9523
+2026-12-10 14:09:05,114 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0547  acc=0.9685
+2026-12-10 14:09:05,899 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0378  acc=0.9723
+2026-12-10 14:09:06,710 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0305  acc=0.9771
+2026-12-10 14:09:07,765 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0249  acc=0.9809
+2026-12-10 14:09:08,455 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0234  acc=0.9819
+2026-12-10 14:09:09,245 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0220  acc=0.9809
+2026-12-10 14:09:09,245 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:09:09,248 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:09:09,249 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:09:09,249 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1048 samples | 40 epochs | pos_weight=0.67
+2026-12-10 14:09:10,190 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0697  acc=0.9656  lr=0.001000
+2026-12-10 14:09:10,989 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0472  acc=0.9752  lr=0.001000
+2026-12-10 14:09:11,960 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0446  acc=0.9733  lr=0.001000
+2026-12-10 14:09:12,858 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0333  acc=0.9781  lr=0.001000
+2026-12-10 14:09:12,859 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:09:12,887 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:09:12,888 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:09:12,889 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1049 samples | 40 epochs | pos_weight=0.66
+2026-12-10 14:09:13,673 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1170  acc=0.9418
+2026-12-10 14:09:14,582 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0901  acc=0.9571
+2026-12-10 14:09:15,406 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0512  acc=0.9733
+2026-12-10 14:09:16,300 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0331  acc=0.9857
+2026-12-10 14:09:17,533 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0283  acc=0.9828
+2026-12-10 14:09:18,362 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0210  acc=0.9867
+2026-12-10 14:09:19,209 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0223  acc=0.9838
+2026-12-10 14:09:20,033 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0196  acc=0.9867
+2026-12-10 14:09:20,033 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:09:20,036 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:09:20,037 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:09:20,038 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1049 samples | 40 epochs | pos_weight=0.66
+2026-12-10 14:09:20,874 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0627  acc=0.9657  lr=0.001000
+2026-12-10 14:09:21,769 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0403  acc=0.9809  lr=0.001000
+2026-12-10 14:09:22,755 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0353  acc=0.9809  lr=0.001000
+2026-12-10 14:09:23,613 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0311  acc=0.9819  lr=0.001000
+2026-12-10 14:09:23,614 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:09:23,642 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:09:23,643 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:09:23,643 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1049 samples | 40 epochs | pos_weight=0.71
+2026-12-10 14:09:24,461 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1242  acc=0.9361
+2026-12-10 14:09:25,181 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0846  acc=0.9581
+2026-12-10 14:09:26,062 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0437  acc=0.9762
+2026-12-10 14:09:26,847 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0447  acc=0.9762
+2026-12-10 14:09:27,613 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0323  acc=0.9800
+2026-12-10 14:09:28,367 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0246  acc=0.9838
+2026-12-10 14:09:29,139 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0235  acc=0.9838
+2026-12-10 14:09:29,885 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0322  acc=0.9819
+2026-12-10 14:09:29,885 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:09:29,889 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:09:29,890 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:09:29,891 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1049 samples | 40 epochs | pos_weight=0.71
+2026-12-10 14:09:30,804 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0665  acc=0.9657  lr=0.001000
+2026-12-10 14:09:31,727 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0419  acc=0.9762  lr=0.001000
+2026-12-10 14:09:32,598 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0324  acc=0.9771  lr=0.001000
+2026-12-10 14:09:33,478 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0323  acc=0.9809  lr=0.001000
+2026-12-10 14:09:33,478 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:09:33,513 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:09:33,515 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:09:33,515 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1049 samples | 40 epochs | pos_weight=0.69
+2026-12-10 14:09:34,273 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1298  acc=0.9361
+2026-12-10 14:09:34,978 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0876  acc=0.9581
+2026-12-10 14:09:35,688 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0416  acc=0.9762
+2026-12-10 14:09:36,382 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0358  acc=0.9771
+2026-12-10 14:09:37,068 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0349  acc=0.9809
+2026-12-10 14:09:37,751 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0255  acc=0.9800
+2026-12-10 14:09:38,436 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0209  acc=0.9828
+2026-12-10 14:09:39,178 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0218  acc=0.9828
+2026-12-10 14:09:39,178 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:09:39,185 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:09:39,187 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:09:39,188 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1049 samples | 40 epochs | pos_weight=0.69
+2026-12-10 14:09:40,058 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0771  acc=0.9638  lr=0.001000
+2026-12-10 14:09:40,884 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0484  acc=0.9743  lr=0.001000
+2026-12-10 14:09:41,725 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0398  acc=0.9762  lr=0.001000
+2026-12-10 14:09:42,571 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0342  acc=0.9771  lr=0.001000
+2026-12-10 14:09:42,572 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:09:42,600 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:09:42,602 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:09:42,602 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1049 samples | 40 epochs | pos_weight=0.69
+2026-12-10 14:09:43,297 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1239  acc=0.9380
+2026-12-10 14:09:43,985 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0876  acc=0.9581
+2026-12-10 14:09:44,664 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0515  acc=0.9657
+2026-12-10 14:09:45,342 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0422  acc=0.9743
+2026-12-10 14:09:46,034 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0355  acc=0.9771
+2026-12-10 14:09:46,720 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0262  acc=0.9809
+2026-12-10 14:09:47,431 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0245  acc=0.9819
+2026-12-10 14:09:48,117 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0226  acc=0.9819
+2026-12-10 14:09:48,117 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:09:48,120 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:09:48,121 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:09:48,121 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1049 samples | 40 epochs | pos_weight=0.69
+2026-12-10 14:09:48,928 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0734  acc=0.9619  lr=0.001000
+2026-12-10 14:09:49,781 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0493  acc=0.9743  lr=0.001000
+2026-12-10 14:09:50,597 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0371  acc=0.9762  lr=0.001000
+2026-12-10 14:09:51,465 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0354  acc=0.9743  lr=0.001000
+2026-12-10 14:09:51,465 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:09:51,509 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:09:51,510 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:09:51,510 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1048 samples | 40 epochs | pos_weight=0.67
+2026-12-10 14:09:52,217 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1066  acc=0.9447
+2026-12-10 14:09:52,912 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0849  acc=0.9542
+2026-12-10 14:09:53,610 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0488  acc=0.9733
+2026-12-10 14:09:54,304 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0509  acc=0.9685
+2026-12-10 14:09:55,004 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0438  acc=0.9723
+2026-12-10 14:09:55,691 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0290  acc=0.9771
+2026-12-10 14:09:56,378 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0291  acc=0.9771
+2026-12-10 14:09:57,068 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0236  acc=0.9781
+2026-12-10 14:09:57,069 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:09:57,072 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:09:57,073 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:09:57,073 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1048 samples | 40 epochs | pos_weight=0.67
+2026-12-10 14:09:57,870 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0754  acc=0.9637  lr=0.001000
+2026-12-10 14:09:58,699 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0550  acc=0.9666  lr=0.001000
+2026-12-10 14:09:59,530 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0380  acc=0.9790  lr=0.001000
+2026-12-10 14:10:00,357 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0412  acc=0.9781  lr=0.001000
+2026-12-10 14:10:00,357 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:10:00,386 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:10:00,387 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:10:00,387 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1049 samples | 40 epochs | pos_weight=0.66
+2026-12-10 14:10:01,089 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1132  acc=0.9495
+2026-12-10 14:10:01,792 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0852  acc=0.9581
+2026-12-10 14:10:02,482 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0494  acc=0.9695
+2026-12-10 14:10:03,169 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0297  acc=0.9857
+2026-12-10 14:10:03,872 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0256  acc=0.9847
+2026-12-10 14:10:04,556 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0179  acc=0.9886
+2026-12-10 14:10:05,238 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0227  acc=0.9847
+2026-12-10 14:10:05,971 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0194  acc=0.9895
+2026-12-10 14:10:05,971 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:10:05,974 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:10:05,975 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:10:05,976 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1049 samples | 40 epochs | pos_weight=0.66
+2026-12-10 14:10:06,781 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0697  acc=0.9628  lr=0.001000
+2026-12-10 14:10:07,607 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0448  acc=0.9781  lr=0.001000
+2026-12-10 14:10:08,434 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0360  acc=0.9828  lr=0.001000
+2026-12-10 14:10:09,256 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0258  acc=0.9886  lr=0.001000
+2026-12-10 14:10:09,256 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:10:09,287 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:10:09,288 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:10:09,289 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1049 samples | 40 epochs | pos_weight=0.71
+2026-12-10 14:10:09,997 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1220  acc=0.9371
+2026-12-10 14:10:10,736 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0942  acc=0.9581
+2026-12-10 14:10:11,421 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0436  acc=0.9800
+2026-12-10 14:10:12,110 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0470  acc=0.9781
+2026-12-10 14:10:12,791 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0290  acc=0.9819
+2026-12-10 14:10:13,487 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0239  acc=0.9857
+2026-12-10 14:10:14,165 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0283  acc=0.9819
+2026-12-10 14:10:14,841 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0202  acc=0.9867
+2026-12-10 14:10:14,841 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:10:14,844 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:10:14,846 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:10:14,846 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1049 samples | 40 epochs | pos_weight=0.71
+2026-12-10 14:10:15,637 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0959  acc=0.9504  lr=0.001000
+2026-12-10 14:10:16,424 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0458  acc=0.9724  lr=0.001000
+2026-12-10 14:10:17,234 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0327  acc=0.9819  lr=0.001000
+2026-12-10 14:10:18,094 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0344  acc=0.9790  lr=0.001000
+2026-12-10 14:10:18,095 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:10:18,123 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:10:18,125 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:10:18,125 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1049 samples | 40 epochs | pos_weight=0.69
+2026-12-10 14:10:18,828 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1237  acc=0.9333
+2026-12-10 14:10:19,525 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.1004  acc=0.9523
+2026-12-10 14:10:20,231 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0656  acc=0.9647
+2026-12-10 14:10:20,926 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0640  acc=0.9657
+2026-12-10 14:10:21,617 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0386  acc=0.9771
+2026-12-10 14:10:22,334 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0250  acc=0.9828
+2026-12-10 14:10:23,047 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0212  acc=0.9857
+2026-12-10 14:10:23,757 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0292  acc=0.9809
+2026-12-10 14:10:23,757 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:10:23,761 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:10:23,762 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:10:23,762 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1049 samples | 40 epochs | pos_weight=0.69
+2026-12-10 14:10:24,580 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0801  acc=0.9600  lr=0.001000
+2026-12-10 14:10:25,403 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0517  acc=0.9733  lr=0.001000
+2026-12-10 14:10:26,250 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0356  acc=0.9790  lr=0.001000
+2026-12-10 14:10:27,097 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0315  acc=0.9828  lr=0.001000
+2026-12-10 14:10:27,098 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
+2026-12-10 14:10:27,127 [INFO] RNN_Classical: ClassicalRNN (PyTorch) initialized | device=cpu | hidden=128 | layers=2 | dropout=0.25 | lr=0.001 | epochs=40
+2026-12-10 14:10:27,128 [INFO] RNN_Classical: _RNNNet built | input_dim=77 | params=59,393
+2026-12-10 14:10:27,129 [INFO] RNN_Classical: Training ClassicalRNN (PyTorch): 1049 samples | 40 epochs | pos_weight=0.69
+2026-12-10 14:10:27,837 [INFO] RNN_Classical:   RNN Epoch   5/40: loss=0.1232  acc=0.9428
+2026-12-10 14:10:28,544 [INFO] RNN_Classical:   RNN Epoch  10/40: loss=0.0948  acc=0.9523
+2026-12-10 14:10:29,267 [INFO] RNN_Classical:   RNN Epoch  15/40: loss=0.0672  acc=0.9647
+2026-12-10 14:10:29,964 [INFO] RNN_Classical:   RNN Epoch  20/40: loss=0.0465  acc=0.9733
+2026-12-10 14:10:30,644 [INFO] RNN_Classical:   RNN Epoch  25/40: loss=0.0409  acc=0.9762
+2026-12-10 14:10:31,339 [INFO] RNN_Classical:   RNN Epoch  30/40: loss=0.0284  acc=0.9781
+2026-12-10 14:10:32,035 [INFO] RNN_Classical:   RNN Epoch  35/40: loss=0.0253  acc=0.9819
+2026-12-10 14:10:32,725 [INFO] RNN_Classical:   RNN Epoch  40/40: loss=0.0280  acc=0.9781
+2026-12-10 14:10:32,725 [INFO] RNN_Classical: ClassicalRNN (PyTorch) training complete
+2026-12-10 14:10:32,728 [INFO] CNN_Classical: ClassicalCNN initialized | device=cpu | n_conv_layers=2 | conv=[1→16→32…] | fc=64 | kernel=3 | dropout=0.0 | lr=0.001 | epochs=40
+2026-12-10 14:10:32,730 [INFO] CNN_Classical: _CNNNet built | input_dim=77 | n_conv_layers=2 | params=40,673 | conv1=16 conv2=32 | kernel=3 | dropout=0.0 | fc=64
+2026-12-10 14:10:32,730 [INFO] CNN_Classical: Training ClassicalCNN (Traditional): 1049 samples | 40 epochs | pos_weight=0.69
+2026-12-10 14:10:33,573 [INFO] CNN_Classical:   CNN Epoch  10/40: loss=0.0847  acc=0.9504  lr=0.001000
+2026-12-10 14:10:34,401 [INFO] CNN_Classical:   CNN Epoch  20/40: loss=0.0514  acc=0.9685  lr=0.001000
+2026-12-10 14:10:35,253 [INFO] CNN_Classical:   CNN Epoch  30/40: loss=0.0398  acc=0.9781  lr=0.001000
+2026-12-10 14:10:36,100 [INFO] CNN_Classical:   CNN Epoch  40/40: loss=0.0324  acc=0.9838  lr=0.001000
+2026-12-10 14:10:36,100 [INFO] CNN_Classical: ClassicalCNN (Traditional) training complete
